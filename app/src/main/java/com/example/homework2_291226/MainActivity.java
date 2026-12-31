@@ -30,9 +30,9 @@ public class MainActivity extends AppCompatActivity {
            // btnClickme.setText(String.valueOf("Oh, yea, I've been clicked!"));
         btnClickme.setText(String.valueOf("Click me"));
         btnClickme.setText(String.valueOf(counter));
-        if (counter == 6){
-            btnClickme.setText(String.valueOf("Enough to click. Go to new start!"));
-            counter = 0;}
+        if (counter%7==0)
+            btnClickme.setText(String.valueOf("BOOM !"));
+            //counter = 0;}
 
 
     }
