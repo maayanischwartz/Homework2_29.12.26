@@ -26,8 +26,10 @@ public class MainActivity extends AppCompatActivity {
 
     public void click(View view) {
         counter++;
-        if (counter == 1)
-            btnClickme.setText(String.valueOf("Oh, yea, I've been clicked!"));
+        //if (counter == 1)
+           // btnClickme.setText(String.valueOf("Oh, yea, I've been clicked!"));
+        btnClickme.setText(String.valueOf("Click me"));
+        btnClickme.setText(String.valueOf(counter));
 
     }
 }
